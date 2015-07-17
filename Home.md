@@ -24,5 +24,6 @@
 - [WordPress SEO by Yoast](https://wordpress.org/plugins/wordpress-seo/) ```Easily update/edit meta & title tags```
 - [Current Menu Item for Custom Post Types](https://wordpress.org/plugins/current-menu-item-for-custom-post-types/) ```Assigns a page to highlight (.current) when viewing a CPT page```
 - [Custom Post Type Permalinks](https://wordpress.org/plugins/custom-post-type-permalinks/) ```Lets you edit the permalink structure of custom post types```
+- [WYSIWYG Widgets / Widget Blocks](https://wordpress.org/plugins/wysiwyg-widgets/) ```Edit widget content using the default WordPress visual editor and media uploading functionality. Create widgets like you would create posts or pages.```
 - [List Custom Taxonomy Widget](https://wordpress.org/plugins/list-custom-taxonomy-widget/) ```Flexible widget for displaying taxonomies for default and custom post types```
 - [Image Widget](https://wordpress.org/plugins/image-widget/) ```Guess what this does. Uses native media uploader interface.```
