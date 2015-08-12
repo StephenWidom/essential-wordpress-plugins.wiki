@@ -26,4 +26,5 @@
 - [Custom Post Type Permalinks](https://wordpress.org/plugins/custom-post-type-permalinks/) ```Lets you edit the permalink structure of custom post types```
 - [WYSIWYG Widgets / Widget Blocks](https://wordpress.org/plugins/wysiwyg-widgets/) ```Edit widget content using the default WordPress visual editor and media uploading functionality. Create widgets like you would create posts or pages.```
 - [List Custom Taxonomy Widget](https://wordpress.org/plugins/list-custom-taxonomy-widget/) ```Flexible widget for displaying taxonomies for default and custom post types```
-- [Image Widget](https://wordpress.org/plugins/image-widget/) ```Guess what this does. Uses native media uploader interface.```
+- [Image Widget](https://wordpress.org/plugins/image-widget/) ```Guess what this does. Uses native media uploader interface```
+- [Image Teleporter](https://wordpress.org/plugins/image-teleporter/) ```Saves local copies (to your media library) of externally hosted images - and updates code to point to local copies```
