@@ -10,6 +10,7 @@
 - [Advanced Custom Fields](https://wordpress.org/plugins/advanced-custom-fields/) ```Store & organize additional data for posts/pages (hawt)```
 
 # Other Good Ideas:
+- [Theme My Login](https://wordpress.org/plugins/theme-my-login/) ```Create themed login, logout, register and user profile pages, restrict/redirect wp-admin access, customize Wordpress Emails```
 - [ACF Fold Flexible Content](https://wordpress.org/plugins/acf-fold-flexible-content/) ```Useful for content-heavy custom fields```
 - [Disable XML-RPC Pingback](https://wordpress.org/plugins/disable-xml-rpc-pingback/) ```Eliminate pingback spam/abuse```
 - [Disable Comments](https://wordpress.org/plugins/disable-comments/) ```Remove the ability to add comments throughout the site```
