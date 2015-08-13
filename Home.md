@@ -10,7 +10,7 @@
 - [Advanced Custom Fields](https://wordpress.org/plugins/advanced-custom-fields/) ```Store & organize additional data for posts/pages (hawt)```
 
 # Other Good Ideas:
-- Advanced Custom Fields Repeater Collapser ```Useful for content-heavy custom fields```
+- [ACF Fold Flexible Content](https://wordpress.org/plugins/acf-fold-flexible-content/) ```Useful for content-heavy custom fields```
 - [Disable XML-RPC Pingback](https://wordpress.org/plugins/disable-xml-rpc-pingback/) ```Eliminate pingback spam/abuse```
 - [Disable Comments](https://wordpress.org/plugins/disable-comments/) ```Remove the ability to add comments throughout the site```
 - [No Page Comment](https://wordpress.org/plugins/no-page-comment/) ```Finer site-wide control for disabling comments/trackbacks```
