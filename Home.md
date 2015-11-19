@@ -1,9 +1,9 @@
 #Essential WordPress Plugins:
 - [Duplicator](https://wordpress.org/plugins/duplicator/) ```Create full site backups (including database)```
-- [Preserved HTML Editor Markup](https://wordpress.org/plugins/preserved-html-editor-markup-plus/) ```Save clients from fucking up HTML markup```
+- [Preserved HTML Editor Markup Plus](https://wordpress.org/plugins/preserved-html-editor-markup-plus/) ```Save clients from fucking up HTML markup```
 - [WP Super Cache](https://wordpress.org/plugins/wp-super-cache/) ```Decrease page-load time and reduce server workload```
 - [TinyMCE Advanced](https://wordpress.org/plugins/tinymce-advanced/) ```Allow clients more advanced visual editor functionality```
-- [Adaptive Images](https://wordpress.org/plugins/adaptive-images/) ```Don't serve unnecessarily large image files – save some bandwidth```
+- [Adaptive Images](http://adaptive-images.com/) ```Don't serve unnecessarily large image files – save some bandwidth (Use the non-plugin version - plugin is bad)```
 - [WP Image File Size Limit](https://wordpress.org/plugins/wp-image-size-limit/) ```Don't allow users to upload huge image files```
 - [EWWW Image Optimizer](https://wordpress.org/plugins/ewww-image-optimizer/) ```Reduce image file size```
 - [iThemes Security](https://wordpress.org/plugins/better-wp-security/) ```Helps reduce risk of being hacked by 1337 h4x0rs (also includes XML-RPC Pingback disable)```
@@ -25,8 +25,9 @@
 - [WordPress SEO by Yoast](https://wordpress.org/plugins/wordpress-seo/) ```Easily update/edit meta & title tags```
 - [Current Menu Item for Custom Post Types](https://wordpress.org/plugins/current-menu-item-for-custom-post-types/) ```Assigns a page to highlight (.current) when viewing a CPT page```
 - [Custom Post Type Permalinks](https://wordpress.org/plugins/custom-post-type-permalinks/) ```Lets you edit the permalink structure of custom post types```
-- [WYSIWYG Widgets / Widget Blocks](https://wordpress.org/plugins/wysiwyg-widgets/) ```Edit widget content using the default WordPress visual editor and media uploading functionality. Create widgets like you would create posts or pages.```
+- [WYSIWYG Widgets / Widget Blocks](https://wordpress.org/plugins/wysiwyg-widgets/) ```Edit widget content using the default WordPress visual editor and media uploading functionality. Create widgets like you would create posts or pages```
 - [List Custom Taxonomy Widget](https://wordpress.org/plugins/list-custom-taxonomy-widget/) ```Flexible widget for displaying taxonomies for default and custom post types```
 - [Image Widget](https://wordpress.org/plugins/image-widget/) ```Guess what this does. Uses native media uploader interface```
 - [Image Teleporter](https://wordpress.org/plugins/image-teleporter/) ```Saves local copies (to your media library) of externally hosted images - and updates code to point to local copies```
 - [WP Better Emails](https://wordpress.org/plugins/wp-better-emails/) ```Creates HTML templates for Wordpress emails```
+- [Advanced Custom Fields: Accordion Tab Field](https://wordpress.org/plugins/acf-accordion/) ```Adds a new field type that groups fields into collapsible tabs with customizable icons```
