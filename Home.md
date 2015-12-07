@@ -31,3 +31,4 @@
 - [Image Teleporter](https://wordpress.org/plugins/image-teleporter/) ```Saves local copies (to your media library) of externally hosted images - and updates code to point to local copies```
 - [WP Better Emails](https://wordpress.org/plugins/wp-better-emails/) ```Creates HTML templates for Wordpress emails```
 - [Advanced Custom Fields: Accordion Tab Field](https://wordpress.org/plugins/acf-accordion/) ```Adds a new field type that groups fields into collapsible tabs with customizable icons```
+- [Admin Post Navigation](https://wordpress.org/plugins/admin-post-navigation/) ```Adds "Previous" and "Next" buttons to post and page edit screens for easier navigation to adjacent posts/pages```
